@@ -21,7 +21,7 @@
   "devDependencies": {
     "@iconify-json/lucide": "^1.2.155",
     "@iconify-json/simple-icons": "^1.2.104",
-    "@tsconfig/node22": "^22.0.6",
+    "@tsconfig/node22": "^22.0.7",
     "@types/node": "^26.6.6",
     "@vitejs/plugin-vue": "^6.0.10",
     "@vue/tsconfig": "^0.9.1",
